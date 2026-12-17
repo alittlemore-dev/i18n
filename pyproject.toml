@@ -13,7 +13,7 @@ dependencies = [
     "structlog>=26.1.0",
     "litestar[pydantic,valkey]>=2.25.0",
     "ecs-logging>=2.3.0",
-    "sentry-sdk[litestar]>=2.77.0,<3",
+    "sentry-sdk[litestar]>=2.77.0,<4",
     "dishka>=1.10.1",
 ]
 

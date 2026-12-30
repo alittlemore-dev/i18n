@@ -46,14 +46,9 @@ MESSAGES: Mapping[LanguageEnum, LanguageMessages] = {
         "shell.language.label": "Язык",
         "shell.footer.api": "API",
         "shell.footer.docs": "Документация",
-        "shell.footer.sourceCode": "Исходный код",
         "shell.footer.siteBuild": "Как устроен сайт",
         "shell.footer.updates": "Обновления",
         "shell.footer.sitemap": "Карта сайта",
-        "shell.footer.email": "Эл. почта",
-        "shell.footer.githubProfile": "Профиль GitHub",
-        "shell.footer.telegramProfile": "Профиль Telegram",
-        "shell.footer.linkedinProfile": "Профиль LinkedIn",
         "shell.cookie.text": "Сайт использует локальное хранилище для базовой работы интерфейса, "
         "сохранения настроек и анонимных реакций. Просмотры считаются агрегированно, "
         "без аналитических cookies.",
@@ -323,14 +318,9 @@ MESSAGES: Mapping[LanguageEnum, LanguageMessages] = {
         "shell.language.label": "Language",
         "shell.footer.api": "API",
         "shell.footer.docs": "Documentation",
-        "shell.footer.sourceCode": "Source code",
         "shell.footer.siteBuild": "How this site is built",
         "shell.footer.updates": "Updates",
         "shell.footer.sitemap": "Sitemap",
-        "shell.footer.email": "Email",
-        "shell.footer.githubProfile": "GitHub profile",
-        "shell.footer.telegramProfile": "Telegram profile",
-        "shell.footer.linkedinProfile": "LinkedIn profile",
         "shell.cookie.text": "The site uses local storage for core interface behavior, saved preferences, "
         "and anonymous reactions. Views are counted in aggregate without analytics "
         "cookies.",
